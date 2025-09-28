@@ -1,0 +1,16 @@
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: taskdb
+server:
+  port: 8080
+
+app:
+  executor:
+    kubernetes:
+      enabled: false
+      namespace: default
+      podName: demo-pod
+      containerName: demo-container
